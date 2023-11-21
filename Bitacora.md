@@ -1,4 +1,3 @@
-## Bitacora
 
 La presente carpeta es la que agrupará todos los temas de las practicas asi como avances y aprendizajes de cada una 
 como archivos de los **retos y objetivos** de cada asignacion.
