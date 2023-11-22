@@ -1,9 +1,9 @@
-## Introducción
+# Introducción
 
 La presente carpeta es la que agrupará todos los temas de las practicas asi como avances y aprendizajes de cada una 
 como archivos de los **retos y objetivos** de cada asignacion.
 
-**## Practica 1 y 2.1 **
+# Practica 1 y 2.1 
 
 En esta segunda sesión de laboratorio, comienza la elaboración de mi bitácora que empieza como un resumen donde afirmo el asimilar las herramientas fundamentales: Git y Visual Studio Code, donde primero se configuro el repositorio "Mecatronica-2023-2024" junto con su wiki y despues formamos equipos de los cuales se asigno un responsable para nuestro grupo que es Galia Balandrano. Posterirmente se creo el repositorio "Mecatronica-Proyectos" y su wiki cuyo objetivo es tener registro de lo que se trabaja, nuestras ideas y avances.
 
@@ -13,16 +13,16 @@ Los retos presentados ofrecieron desafíos como la utilizacion de Git Hub con vi
 
 Por ultimo durante esta sesión logre una comprensión mejor de Git, Visual  S y la dinámica de los repositorios. Sin embargo, tambien identifique oportunidades para mejorar tales como problemas con los commits y organización de archivos ademas de que debo leer mejor y aprender a seguir instrucciones para tener las cosas bien y menores desafios.
 
-**## Practica 2.2 **
+### Practica 2.2 
 
-**## Practica 3 **
+### Practica 3 
 
-**## Practica 4 **
+### Practica 4 
 
-Con placa **## Practica 5 **
+Con placa ### Practica 5 
 
-**## Practica 6 **
+### Practica 6
 
-**## Practica 7 **
+### Practica 7 
 
-**## Practica 8 **
+### Practica 8 
