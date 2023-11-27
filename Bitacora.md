@@ -15,6 +15,8 @@ Por ultimo durante esta sesión logre una comprensión mejor de Git, Visual  S y
 
 ### Practica 2.2 
 
+Durante la elaboración de la practica 2.2 aprendi a dibujar en 2D en un programa llamado Inkscape, en el desarrollo de la clase fundamental seguir los pasos para la instalación Inkscape en ubuntu, ver si lo hice bien y si podia utilizar todas las herramientas. Para la realización de los retos tuve que llevar a cabo los ejemplos y no tanto hacerlos y plasmarlos sino entender como hacer cada cosa para a la hora de hacer el reto yo logré aplicarlos y durante la realización apesar de que entendi y analice los ejercicios tuve  que regresar para volver a checar como se hacia y cada reto lo realice con exito y dedicación haciendolo lo más similar posible. AL igual que aprendí como subir cada cosa al github y fortaleci lo que aprendi desde la practica uno como los commits para reflejar el progreso continuo.
+
 ### Practica 3 
 
 ### Practica 4 
