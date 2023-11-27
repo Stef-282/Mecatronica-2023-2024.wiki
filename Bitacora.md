@@ -19,7 +19,10 @@ Durante la elaboración de la practica 2.2 aprendi a dibujar en 2D en un program
 
 ### Practica 3 
 
+Para la practica 3 tuve que modelar en 3D, este fue un punto más sencillo para mi ya que ya habia trabajado antes con modelado 3D en solidworks, en este caso aprendi que debo trabajar en la plataforma que se me pida sabiendo que en una empresa no siempre me podran pagar un software o programa para desarrollarlo, para la practica descargue Freecad y aprendi a usarlo exactamente como el la practica 2 analizando los ejercicios y despues realizando los retos teniendo un resultado satisfactorio para poder a futuro crear mi cad para el proyecto final.
+
 ### Practica 4 
+
 
 **Con placa**
 ### Practica 5 
