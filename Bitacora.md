@@ -23,8 +23,11 @@ Para la practica 3 tuve que modelar en 3D, este fue un punto más sencillo para 
 
 ### Practica 4 
 
+Esta practica se enfoca en el diseño 3D mediante croquis en FreeCAD. Aprendi a usar operaciones fundamentales como extrusión, revolución y vaciado, así como formas para crear croquis, desde importar archivos SVG hasta usar herramientas como el banco de trabajo PART, Draft y Sketcher, con base a restricciones de boceto.
 
-**Con placa**
+Con la practica adquiri comprensión profunda de cómo crear diseños 3D a partir de croquis 2D en FreeCAD y se enfatiza la importancia de las restricciones de boceto para reducir grados de libertad y definir completamente los croquis con diferentes métodos de construcción  que ofrecen flexibilidad para adaptarse a diversos diseños y situaciones.
+   
+
 ### Practica 5 
 
 ### Practica 6
