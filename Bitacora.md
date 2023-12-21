@@ -42,8 +42,25 @@ Esta practica no tenia retos aparte sin embargo habian cosas muy importantes que
 
 ### Practica 6
 
+La práctica fue para diseñar circuitos digitales utilizando Icestudio. Con la practica anterior y la creación de circuitos básicos con LED, pulsadores, el uso de buses y etiquetas para simplificar la conexión entre componentes me fue mas sencilla la manipulación de bits con operaciones como NOT y la creación de circuitos para controlar LEDs mediante pulsadores.
+
+COn ello resalte la diferencia entre el pensamiento de hardware y software. Por otra parte se realizo introduccion a conceptos como el cableado, la manipulación de bits y la creación de circuitos combinacionales. La practica me ayudo a comprender cómo los circuitos digitales procesan información y como también la tecnologia y las herramientas de diseño como Icestudio facilita la creación y comprensión de estos circuitos. 
 
 ### Practica 7 
 
+En la práctica de Diseño Digital en FPGA se realizaron muchas cosas las principales:
+
+-Generación de señales de frecuencia fija y variable
+- Contadores y su aplicación
+- Biestables T y su uso como divisores de frecuencia tiempo,etc.
+- Generación de tonos audibles
+
+Y al entender los temas sin necesidad de hacerlos solo ver como se hacen y comprender bien su funcionamiento, el proceso, etc logre hacer los retos de la practica el primer retto fue Generar notas musicales, para ella calcule y desarrolle variables para las frecuencias correspondientes a las notas do-re-mi-fa porque cada nota tiene diferente frecuencia, posteriormente probe cada variable generada independientemente, luego para tocar la escala musical diseñe un circuito para tocar las cuatro notas anteriores de manera secuencial con un tiempo por nota  utilizando generadores en paralelo y un multiplexor.
+
+La importancia de ir haciendo las practicas en orden y con la correcta atencion empeño y detenimiento me llevo a entender y poder realizar estos retos, los retos es aplicar conocimientos teóricos en la práctica. Además, tuve que tener precisión en cálculos y diseño para lograr las frecuencias deseadas y cómo estas señales se convertiria en sonidos audibles.
 
 ### Practica 8 
+
+Este laboratorio de Control Digital de Motores es para manipular y gestionar actuadores mediante señales digitales. Como la generación de señales PWM para mover motores, la frecuencia y ciclo de trabajo y tambien con las señales PWM controlar los impulsos asi como la configuracion de sensores infarrojos y seguimiento de linea, esta practica no la realice con la FPGA ya que la mayoria de los conocimientos los tenia y los implementamos en el proyecto final desde la manipulacion de servos, de sensores infrarrojos, señales PWM controladas y generacion de impulsos para motores y servomotores asi como el seguimiento de linea por lo que cuento con los conocimientos y el hacerlo en la FPGA nos iba a quitar tiempo pero para la elaboracion del proyecto esta practica 8 fue base para entender y ir avanzando en el mismo.
+
+A continuacion dejo el link del proyecto en la parte de diseño software donde implentamos estos conocimientos: https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-5:-Software-Design#desglose
