@@ -36,7 +36,7 @@ En esta práctica se utilizaron placas FPGAs Libres con una aplicacion llamada I
 - Uso de Icestudio explicacion de como hacer la comunicacion y todas las herramientas.
 - Pruebas y Verificación como en casi todos lo lenguajes de programacion se uso el "Hola Mundo".
 
-Tras hacer la practica y cada paso logré desarrollar circuitos digitales  La práctica me gusta ya que es facil de hacer algo nuevo para aprender y al ser FPGAs libres, promueve la independencia de los  fabricantes y facilita la experimentación de todos.
+Tras hacer la practica y cada paso logré desarrollar circuitos digitales  La práctica me gusta ya que es facil de hacer algo nuevo para aprender y al ser FPGAs libres, promueve la independencia de los  fabricantes y facilita la experimentación de todos los que buscan aprender cosas nuevas.
 
 ### Practica 6
 
