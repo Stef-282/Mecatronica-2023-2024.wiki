@@ -38,8 +38,12 @@ En esta práctica se utilizaron placas FPGAs Libres con una aplicacion llamada I
 
 Tras hacer la practica y cada paso logré desarrollar circuitos digitales  La práctica me gusta ya que es facil de hacer algo nuevo para aprender y al ser FPGAs libres, promueve la independencia de los  fabricantes y facilita la experimentación de todos los que buscan aprender cosas nuevas.
 
+Esta practica no tenia retos aparte sin embargo habian cosas muy importantes que aprender y descargar para las practicas futuras.
+
 ### Practica 6
 
+
 ### Practica 7 
+
 
 ### Practica 8 
