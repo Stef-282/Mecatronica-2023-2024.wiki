@@ -30,6 +30,14 @@ Con la practica adquiri comprensión profunda de cómo crear diseños 3D a parti
 
 ### Practica 5 
 
+En esta práctica se utilizaron placas FPGAs Libres con una aplicacion llamada Icestudio y la placa Alhambra II sin embargo yo ocupe la version 1 puesto que entre tarde a la materia y se llevaron a cabo una serie de pasos:
+ 
+- Configuración de la Placa como usarla que se debe ver donde presionar etc.
+- Uso de Icestudio explicacion de como hacer la comunicacion y todas las herramientas.
+- Pruebas y Verificación como en casi todos lo lenguajes de programacion se uso el "Hola Mundo".
+
+Tras hacer la practica y cada paso logré desarrollar circuitos digitales  La práctica me gusta ya que es facil de hacer algo nuevo para aprender y al ser FPGAs libres, promueve la independencia de los  fabricantes y facilita la experimentación de todos.
+
 ### Practica 6
 
 ### Practica 7 
