@@ -19,7 +19,7 @@ Durante la elaboración de la practica 2.2 aprendi a dibujar en 2D en un program
 
 ### Practica 3 
 
-Para la practica 3 tuve que modelar en 3D, este fue un punto más sencillo para mi ya que ya habia trabajado antes con modelado 3D en solidworks, en este caso aprendi que debo trabajar en la plataforma que se me pida sabiendo que en una empresa no siempre me podran pagar un software o programa para desarrollarlo, para la practica descargue Freecad y aprendi a usarlo exactamente como el la practica 2 analizando los ejercicios y despues realizando los retos teniendo un resultado satisfactorio para poder a futuro crear mi cad para el proyecto final.
+Para la practica 3 tuve que modelar en 3D, este fue un punto más sencillo para mi ya que ya habia trabajado antes con modelado 3D en solidworks, en este caso aprendi que debo trabajar en la plataforma que se me pida sabiendo que en una empresa no siempre me podran pagar un software o programa para desarrollarlo, para la practica descargue Freecad y aprendi a usarlo exactamente como el la practica 2 analizando los ejercicios y despues realizando los retos teniendo un resultado satisfactorio para poder a futuro crear mi CAD para el proyecto final.
 
 ### Practica 4 
 
@@ -40,11 +40,17 @@ Tras hacer la practica y cada paso logré desarrollar circuitos digitales  La pr
 
 Esta practica no tenia retos aparte sin embargo habian cosas muy importantes que aprender y descargar para las practicas futuras.
 
+
+Esta practica la pude desarrollar exitosamente y subi videos de como la placa hacia lo que se le pedia.
+
 ### Practica 6
 
 La práctica fue para diseñar circuitos digitales utilizando Icestudio. Con la practica anterior y la creación de circuitos básicos con LED, pulsadores, el uso de buses y etiquetas para simplificar la conexión entre componentes me fue mas sencilla la manipulación de bits con operaciones como NOT y la creación de circuitos para controlar LEDs mediante pulsadores.
 
-COn ello resalte la diferencia entre el pensamiento de hardware y software. Por otra parte se realizo introduccion a conceptos como el cableado, la manipulación de bits y la creación de circuitos combinacionales. La practica me ayudo a comprender cómo los circuitos digitales procesan información y como también la tecnologia y las herramientas de diseño como Icestudio facilita la creación y comprensión de estos circuitos. 
+Con ello resalte la diferencia entre el pensamiento de hardware y software. Por otra parte se realizo introduccion a conceptos como el cableado, la manipulación de bits y la creación de circuitos combinacionales. La practica me ayudo a comprender cómo los circuitos digitales procesan información y como también la tecnologia y las herramientas de diseño como Icestudio facilita la creación y comprensión de estos circuitos. 
+
+La practica fue realizada con una placa FPGA con la version anterior a la AlhambraII
+![WhatsApp Image 2024-01-11 at 6 04 06 PM](https://github.com/Stef-282/Mecatronica-2023-2024/assets/145765270/0538eb36-1f78-4f1a-bf5f-8ccf287d8702)
 
 ### Practica 7 
 
