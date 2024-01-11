@@ -79,3 +79,7 @@ Adjunto la parte mecanica del proyecto:
 
 https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-3:-Mechanical-Design#paso-3-dise%C3%B1o-mec%C3%A1nico
 
+
+Planos:
+
+https://github.com/galia-urjc/Mecatronica-Proyecto/wiki/Step-4:-Blueprints#paso-4-planos
